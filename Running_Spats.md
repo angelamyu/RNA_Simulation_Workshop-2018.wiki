@@ -20,6 +20,9 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
      >targets=./5S.fa  
 
      Be sure to remove the '#' at the beginning of the above four lines. 
+     - cotrans is a variable to indicate whether or not we are looking at cotranscriptional SHAPE-Seq data
+     - r1 and r2 indicates where our sequencing data is located. SHAPE-Seq uses paired-end sequencing so r1 indicates Read 1's file and r2 indicates Read 2's file.
+     - targets is a FASTA file that contains the sequence we are aligning our reads to.
    - Save the file
 3. Now that we have configured spats, let's run it!
    - In the terminal, type `spats_tool run` and press `Enter`. 
@@ -34,5 +37,16 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - In the terminal, type `spats_tool dump run` and press `Enter`.
    - The output file '5S.csv' has now been generated.
 5. Double click on '5S.csv' in the File Manager
-   - You will notice 9 columns
-6. Create reactivities file to be used in RNAstructure. 
+   - You will notice 9 columns. For this workshop, we will use 3 of the columns: site, nt, and rho.
+     - site = nucleotide number
+     - nt = nucleotide sequence
+     - rho = rho reactivity
+6. Create reactivities and sequence files to be used in RNAstructure. 
+   - Switch back to your terminal window and type `python parse_spats_output.py --input 5S.csv --linker "CTGACTCGGGCACCAAGGAC" --output_prefix 5S_rRNA_Ecoli` and then press `Enter`
+     - input = Spats output that we are parsing
+     - linker = Sequence that is ligated to the RNA in the SHAPE-Seq protocol for reverse transcription. Since this sequence is not part of the RNA of interest, we will remove this before making structure predictions. 
+     - output_prefix = What to name output files
+   - Two output files will be generated:
+     1. 5S_rRNA_Ecoli.seq = sequence file
+     2. 5S_rRNA_Ecoli.rho = reactivities file with rho reactivities
+7. Now we're ready to make SHAPE-directed secondary structure prediction! Continue to [[Secondary structure prediction using RNAstructure | Secondary_structure_prediction]]. 
