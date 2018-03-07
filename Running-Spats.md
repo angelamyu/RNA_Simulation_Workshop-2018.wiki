@@ -48,5 +48,5 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
      - output_prefix = What to name output files
    - Two output files will be generated:
      1. 5S_rRNA_Ecoli.seq = sequence file
-     2. 5S_rRNA_Ecoli.rho = reactivities file with rho reactivities
+     2. 5S_rRNA_Ecoli.shape = reactivities file with rho reactivities
 7. Now we're ready to make SHAPE-directed secondary structure prediction! Continue to [[Secondary structure prediction using RNAstructure | Secondary structure prediction]]. 
