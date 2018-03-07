@@ -65,7 +65,6 @@ Now we will repeat the predictions, but with SHAPE constraints.
 
 ### Predicting secondary structures of more RNAs
 If you have time, feel free to use other features of RNAstructure and trying StructureEditor, which has more features specifically for RNA structure drawing. 
-Also there are more SHAPE-Seq reactivities, sequences, and accepted structures you can try in the folders:
-- `/home/rnasim2016/Tutorials/secondary-structures/reactivities`
-- `/home/rnasim2016/Tutorials/secondary-structures/RNA_sequences`
+Also there are two more SHAPE-Seq experiments and accepted structures you can try in the folders:
+- `/home/rnasim2016/Tutorials/secondary-structures/SHAPE-Seq`
 - `/home/rnasim2016/Tutorials/secondary-structures/accepted_structures`
