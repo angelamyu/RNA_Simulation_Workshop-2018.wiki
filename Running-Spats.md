@@ -1,4 +1,4 @@
-## Calculating reactivities from sequencing reads
+### Calculating reactivities from sequencing reads
 
 SHAPE-Seq sequencing reads will be processed by [[Spats | http://luckslab.github.io/spats/index.html]] to obtain reactivities. 
 
@@ -49,4 +49,4 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - Two output files will be generated:
      1. 5S_rRNA_Ecoli.seq = sequence file
      2. 5S_rRNA_Ecoli.rho = reactivities file with rho reactivities
-7. Now we're ready to make SHAPE-directed secondary structure prediction! Continue to [[Secondary structure prediction using RNAstructure | Secondary_structure_prediction]]. 
+7. Now we're ready to make SHAPE-directed secondary structure prediction! Continue to [[Secondary structure prediction using RNAstructure | Secondary structure prediction]]. 
