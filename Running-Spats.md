@@ -15,10 +15,10 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - Edit the lines so the following variables are defined as the following: 
 
      >cotrans=False  
-     >r1=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R1_001.fastq  
-     >r2=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R2_001.fastq  
-     >targets=./5S.fa  
-
+     >target=./5S.fa 
+     >r1=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R1_001.fastq.gz
+     >r2=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R2_001.fastq.gz
+      
      Be sure to remove the '#' at the beginning of the above four lines. 
      - cotrans is a variable to indicate whether or not we are looking at cotranscriptional SHAPE-Seq data
      - r1 and r2 indicates where our sequencing data is located. SHAPE-Seq uses paired-end sequencing so r1 indicates Read 1's file and r2 indicates Read 2's file.
