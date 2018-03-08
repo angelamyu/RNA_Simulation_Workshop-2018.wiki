@@ -14,7 +14,7 @@ There are a lot of functionalities that the RNAstructure suite offers, including
    - Edit the "Output File" name from `5S_rRNA_Ecoli.ct` to `5S_rRNA_Ecoli_noSHAPE.ct` so we can compare these predictions with those with SHAPE-Seq data we will make later. 
    - Click "Start"
    - This will simultaneously generate MFE and MEA structures. Additionally this step will generate other files, in particular it will also generate a partition function in the file `5S_rRNA_Ecoli_noSHAPE.pfs`. Click on "MFE Structure" and "MEA Structure" to look at these predicted structures. 
-     - The first structure are the MFE and MEA structure respectively. 
+     - The first structure are the MFE and MEA structure respectively. The next "best" structures will be labeled as structure 2 or greater. 
      - Click on "MFE Structure" again and then from the top tabs, click on "Draw" and then "Go to Structure...". This allows you to look at the next MFE structures. 
    - NOT SURE IF I NEED TO KEEP THIS IN: The next best MEA structures were not generated automatically from the previous step, so let's rerun and explicitly go for multiple structures. 
      - Click on "RNA" and then "MaxExpect: Predict RNA MEA Structure" 
