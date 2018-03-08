@@ -5,12 +5,12 @@ SHAPE-Seq sequencing reads will be processed by [[Spats | http://luckslab.github
 We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop. 
 1. Click on the 'File Manager' icon in the bottom left-side of the screen. Go to Tutorials -> secondary-structures -> 5S_rRNA_Ecoli
    - Full path is `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli`
-2. Create an empty configuration file. 
+2. Create an empty configuration file: 
    - Click on the 'Tools' tab and then click on 'Open Current Folder in Terminal'
    - A terminal will open at the `5S_rRNA_Ecoli` folder
    - Type `spats_tool init` in the terminal and press `Enter`
    - You will notice in the 'File Manager' that a new file called 'spats.config' has been created
-3. Edit the configuration file, 'spats.config'
+3. Edit the configuration file, 'spats.config':
    - Double-click on 'spats.config'. This will open up the file in a text editor.
    - Edit the lines so the following variables are defined as the following: 
 
@@ -33,7 +33,7 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
      1. run.spats - contains the processed data that we will next output into a more readable format
      2. spats.log - contains the run log
      3. spats.ipynb - This is still in development and we can ignore this file.
-4. Output reactivities
+4. Output reactivities:
    - In the terminal, type `spats_tool dump run` and press `Enter`.
    - The output file '5S.csv' has now been generated.
 5. Double click on '5S.csv' in the File Manager
@@ -41,7 +41,7 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
      - site = nucleotide number
      - nt = nucleotide sequence
      - rho = rho reactivity
-6. Create reactivities and sequence files to be used in RNAstructure. 
+6. Create reactivities and sequence files to be used in RNAstructure: 
    - Switch back to your terminal window and type `python parse_spats_output.py --input 5S.csv --linker "CTGACTCGGGCACCAAGGAC" --output_prefix 5S_rRNA_Ecoli` and then press `Enter`
      - input = Spats output that we are parsing
      - linker = Sequence that is ligated to the RNA in the SHAPE-Seq protocol for reverse transcription. Since this sequence is not part of the RNA of interest, we will remove this before making structure predictions. 
