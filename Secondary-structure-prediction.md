@@ -25,7 +25,8 @@ There are a lot of functionalities that the RNAstructure suite offers, including
      - You will now see multiple MEA structures that you can look through by clicking on "Draw" and then "Go to Structure...". 
 5. Now we will statistically sample a structure
    - Click on "RNA" and then "Stochastic RNA Sampling" 
-   - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_noSHAPE.pfs` file. Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_noSHAPE_sample.ct` and click "Open".
+   - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_noSHAPE.pfs` file. 
+   - Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_noSHAPE_sample.ct`.
    - We will leave the defaults for "Ensemble Size" and "Random Seed". Press "START"
      - Ensemble Size = number of structures to sample
      - Random Seed = generates different samples when you vary this number
@@ -58,7 +59,8 @@ Now we will repeat the predictions, but with SHAPE constraints.
      - You will now see multiple MEA structures that you can look through by clicking on "Draw" and then "Go to Structure...". 
 5. Now we will statistically sample a structure
    - Click on "RNA" and then "Stochastic RNA Sampling" 
-   - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file. Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_SHAPE_sample.ct` and click "Open".
+   - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file. 
+   - Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_SHAPE_sample.ct` and click "Open".
    - We will leave the defaults for "Ensemble Size" and "Random Seed". Press "START"
      - Ensemble Size = number of structures to sample
      - Random Seed = generates different samples when you vary this number
