@@ -16,9 +16,13 @@ There are a lot of functionalities that the RNAstructure suite offers, including
    - This will simultaneously generate MFE and MEA structures. Additionally this step will generate other files, in particular it will also generate a partition function in the file `5S_rRNA_Ecoli_noSHAPE.pfs`. Click on "MFE Structure" and "MEA Structure" to look at these predicted structures. 
      - The first structure are the MFE and MEA structure respectively. The next "best" structures will be labeled as structure 2 or greater. 
      - Click on "MFE Structure" again and then from the top tabs, click on "Draw" and then "Go to Structure...". This allows you to look at the next MFE structures. 
-   - NOT SURE IF I NEED TO KEEP THIS IN: The next best MEA structures were not generated automatically from the previous step, so let's rerun and explicitly go for multiple structures. 
+   - The next best MEA structures were not generated automatically with default values from the previous step, so let's rerun and explicitly go for multiple structures. 
      - Click on "RNA" and then "MaxExpect: Predict RNA MEA Structure" 
-     - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_noSHAPE.pfs` file and click "Open". 
+     - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_noSHAPE.pfs` file.
+     - Type in "0" for "Window Size:". 
+       - When this parameter is greater than 0, it screens out structures that have base pairs ± the window size away from each other and no other distinct base pairs. This makes the structures outputted more distinct from each other rather than very similar structures. By setting the window size to 0, we are turning this feature off. 
+     - Change the "CT file:" name to "5S_rRNA_Ecoli_noSHAPE_multMEA.ct" and then click "Open"
+     - You will now see multiple MEA structures that you can look through by clicking on "Draw" and then "Go to Structure...". 
 5. Now we will statistically sample a structure
    - Click on "RNA" and then "Stochastic RNA Sampling" 
    - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_noSHAPE.pfs` file. Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_noSHAPE_sample.ct` and click "Open".
@@ -45,9 +49,13 @@ Now we will repeat the predictions, but with SHAPE constraints.
    - This will simultaneously generate MFE and MEA structures. Additionally this step will generate other files, in particular it will also generate a partition function in the file `5S_rRNA_Ecoli_SHAPE.pfs`. Click on "MFE Structure" and "MEA Structure" to look at these predicted structures. You can also click on "MFE Structure + SHAPE" and "MEA Structure + SHAPE" to look at these predicted structures with SHAPE reactivities overlaid. 
      - The first structure are the MFE and MEA structure respectively. 
      - Click on "MFE Structure + SHAPE" again and then from the top tabs, click on "Draw" and then "Go to Structure...". This allows you to look at the next MFE structures. 
-   - NOT SURE IF I NEED TO KEEP THIS IN: The next best MEA structures were not generated automatically from the previous step, so let's rerun and explicitly go for multiple structures. 
+   - The next best MEA structures were not generated automatically with default values from the previous step, so let's rerun and explicitly go for multiple structures. 
      - Click on "RNA" and then "MaxExpect: Predict RNA MEA Structure" 
-     - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file and click "Open". 
+     - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file.
+     - Type in "0" for "Window Size:". 
+       - When this parameter is greater than 0, it screens out structures that have base pairs ± the window size away from each other and no other distinct base pairs. This makes the structures outputted more distinct from each other rather than very similar structures. By setting the window size to 0, we are turning this feature off. 
+     - Change the "CT file:" name to "5S_rRNA_Ecoli_noSHAPE_multMEA.ct" and then click "Open"
+     - You will now see multiple MEA structures that you can look through by clicking on "Draw" and then "Go to Structure...". 
 5. Now we will statistically sample a structure
    - Click on "RNA" and then "Stochastic RNA Sampling" 
    - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file. Rename the "CT File" line to `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli/5S_rRNA_Ecoli_SHAPE_sample.ct` and click "Open".
@@ -68,3 +76,7 @@ If you have time, feel free to use other features of RNAstructure and trying Str
 Also there are two more SHAPE-Seq experiments and accepted structures you can try in the folders:
 - `/home/rnasim2016/Tutorials/secondary-structures/SHAPE-Seq`
 - `/home/rnasim2016/Tutorials/secondary-structures/accepted_structures`
+
+
+### Acknowledgements
+I would like to thank my kind lab mates for testing out this workshop and Prof. Dave Matthews for answering my questions about RNAstructure. Thank you all for your time and attention. I hope you have learned something useful to your research today!
