@@ -70,7 +70,7 @@ Now we will repeat the predictions, but with SHAPE constraints.
 ### Check accuracy of predicted structure with accepted structure
 1. Click on the icon of a pencil near the top.
 2. Open the file `/home/rnasim2016/Tutorials/secondary-structures/accepted_structures/5S_Ecoli_correct.ct`. This will draw the crystal structure of the _E. coli_ 5S rRNA. 
-3. Take a look at differences and similarities of the structures you have predicted through these various methods and with and without SHAPE direction compared to the crystal structure. 
+3. Take a look at differences and similarities of the structures you have predicted through these various methods and with and without SHAPE direction compared to the crystal structure. Do you think adding in SHAPE reactivities increased the predictive accuracy for each method? 
 
 
 ### Predicting secondary structures of more RNAs
