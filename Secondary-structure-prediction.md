@@ -54,7 +54,7 @@ Now we will repeat the predictions, but with SHAPE constraints.
      - Click on the "..." in the "Partition Function Save File" line. Select `5S_rRNA_Ecoli_SHAPE.pfs` file.
      - Type in "0" for "Window Size:". 
        - When this parameter is greater than 0, it screens out structures that have base pairs ± the window size away from each other and no other distinct base pairs. This makes the structures outputted more distinct from each other rather than very similar structures. By setting the window size to 0, we are turning this feature off. 
-     - Change the "CT file:" name to "5S_rRNA_Ecoli_noSHAPE_multMEA.ct" and then click "Open"
+     - Change the "CT file:" name to "5S_rRNA_Ecoli_SHAPE_multMEA.ct" and then click "Open"
      - You will now see multiple MEA structures that you can look through by clicking on "Draw" and then "Go to Structure...". 
 5. Now we will statistically sample a structure
    - Click on "RNA" and then "Stochastic RNA Sampling" 
